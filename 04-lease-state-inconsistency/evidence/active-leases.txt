@@ -1,0 +1,580 @@
+leases:
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash10xzjz7vr3e2kewxrpku0gs0fyc0yx9t9hnprsf/125039
+      xid: 1/1/akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+      rate:
+        amount: "0.860647000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "125079"
+    id:
+      bseq: 0
+      dseq: "125039"
+      gseq: 1
+      oseq: 1
+      owner: akash10xzjz7vr3e2kewxrpku0gs0fyc0yx9t9hnprsf
+      provider: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    price:
+      amount: "0.860647000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash10dg09w23447833g7t5ad34kv077vh824sfhazm/126137
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "2.349334000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "126161"
+    id:
+      bseq: 0
+      dseq: "126137"
+      gseq: 1
+      oseq: 1
+      owner: akash10dg09w23447833g7t5ad34kv077vh824sfhazm
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "2.349334000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash10dg09w23447833g7t5ad34kv077vh824sfhazm/126352
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "2.349334000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "126397"
+    id:
+      bseq: 0
+      dseq: "126352"
+      gseq: 1
+      oseq: 1
+      owner: akash10dg09w23447833g7t5ad34kv077vh824sfhazm
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "2.349334000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash10dg09w23447833g7t5ad34kv077vh824sfhazm/126638
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "2.349334000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "126659"
+    id:
+      bseq: 0
+      dseq: "126638"
+      gseq: 1
+      oseq: 1
+      owner: akash10dg09w23447833g7t5ad34kv077vh824sfhazm
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "2.349334000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash10dg09w23447833g7t5ad34kv077vh824sfhazm/126729
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "2.349334000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "126742"
+    id:
+      bseq: 0
+      dseq: "126729"
+      gseq: 1
+      oseq: 1
+      owner: akash10dg09w23447833g7t5ad34kv077vh824sfhazm
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "2.349334000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash10dg09w23447833g7t5ad34kv077vh824sfhazm/126751
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "2.349334000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "126763"
+    id:
+      bseq: 0
+      dseq: "126751"
+      gseq: 1
+      oseq: 1
+      owner: akash10dg09w23447833g7t5ad34kv077vh824sfhazm
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "2.349334000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash1s4mfmk9zvwfv5h667k8pckmhsqycvh5m894rkh/128904
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "0.598964000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "128938"
+    id:
+      bseq: 0
+      dseq: "128904"
+      gseq: 1
+      oseq: 1
+      owner: akash1s4mfmk9zvwfv5h667k8pckmhsqycvh5m894rkh
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "0.598964000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash1s4mfmk9zvwfv5h667k8pckmhsqycvh5m894rkh/129103
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "0.598964000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "129131"
+    id:
+      bseq: 0
+      dseq: "129103"
+      gseq: 1
+      oseq: 1
+      owner: akash1s4mfmk9zvwfv5h667k8pckmhsqycvh5m894rkh
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "0.598964000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash1s4mfmk9zvwfv5h667k8pckmhsqycvh5m894rkh/129191
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "0.598964000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "129205"
+    id:
+      bseq: 0
+      dseq: "129191"
+      gseq: 1
+      oseq: 1
+      owner: akash1s4mfmk9zvwfv5h667k8pckmhsqycvh5m894rkh
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "0.598964000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash13nur7jph6q7dghr5xqkj6vd7xpzwdy8kup6yrw/124205
+      xid: 1/1/akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+      rate:
+        amount: "4.210193000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "124240"
+    id:
+      bseq: 0
+      dseq: "124205"
+      gseq: 1
+      oseq: 1
+      owner: akash13nur7jph6q7dghr5xqkj6vd7xpzwdy8kup6yrw
+      provider: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    price:
+      amount: "4.210193000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash13nur7jph6q7dghr5xqkj6vd7xpzwdy8kup6yrw/124290
+      xid: 1/1/akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+      rate:
+        amount: "4.210193000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "124299"
+    id:
+      bseq: 0
+      dseq: "124290"
+      gseq: 1
+      oseq: 1
+      owner: akash13nur7jph6q7dghr5xqkj6vd7xpzwdy8kup6yrw
+      provider: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    price:
+      amount: "4.210193000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash13nur7jph6q7dghr5xqkj6vd7xpzwdy8kup6yrw/124351
+      xid: 1/1/akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+      rate:
+        amount: "4.210193000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "124364"
+    id:
+      bseq: 0
+      dseq: "124351"
+      gseq: 1
+      oseq: 1
+      owner: akash13nur7jph6q7dghr5xqkj6vd7xpzwdy8kup6yrw
+      provider: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    price:
+      amount: "4.210193000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash13nur7jph6q7dghr5xqkj6vd7xpzwdy8kup6yrw/124355
+      xid: 1/1/akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+      rate:
+        amount: "4.210193000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "124368"
+    id:
+      bseq: 0
+      dseq: "124355"
+      gseq: 1
+      oseq: 1
+      owner: akash13nur7jph6q7dghr5xqkj6vd7xpzwdy8kup6yrw
+      provider: akash1e4a8vj57pwtcxgamqrfdl4nrqvlpmz5g8f32p8
+    price:
+      amount: "4.210193000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash15nwqj8uj0k05yme3aw2gdqjjpxj9gmyjv64wwz/126915
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "0.860647000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "126955"
+    id:
+      bseq: 0
+      dseq: "126915"
+      gseq: 1
+      oseq: 1
+      owner: akash15nwqj8uj0k05yme3aw2gdqjjpxj9gmyjv64wwz
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "0.860647000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash14l8fzcmqqcmrztjvc9plmwsp3xz3cpyz4ay8df/128338
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "2.372595000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "128366"
+    id:
+      bseq: 0
+      dseq: "128338"
+      gseq: 1
+      oseq: 1
+      owner: akash14l8fzcmqqcmrztjvc9plmwsp3xz3cpyz4ay8df
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "2.372595000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+- escrow_payment:
+    id:
+      aid:
+        scope: deployment
+        xid: akash1m85stu5fvu6gxr6hv0jchat5xxujwhs9t93ket/2000000100
+      xid: 1/1/akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    state:
+      balance:
+        amount: "0.000000000000000000"
+        denom: uact
+      owner: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+      rate:
+        amount: "0.598964000000000000"
+        denom: uact
+      state: open
+      unsettled:
+        amount: "0.000000000000000000"
+        denom: uact
+      withdrawn:
+        amount: "0"
+        denom: uact
+  lease:
+    closed_on: "0"
+    created_at: "127377"
+    id:
+      bseq: 0
+      dseq: "2000000100"
+      gseq: 1
+      oseq: 1
+      owner: akash1m85stu5fvu6gxr6hv0jchat5xxujwhs9t93ket
+      provider: akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn
+    price:
+      amount: "0.598964000000000000"
+      denom: uact
+    reason: lease_closed_invalid
+    state: active
+pagination:
+  next_key: null
+  total: "16"

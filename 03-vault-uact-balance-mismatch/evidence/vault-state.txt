@@ -1,0 +1,19 @@
+vault_state:
+  balances:
+  - amount: "7044226867"
+    denom: uact
+  - amount: "21195034037"
+    denom: uakt
+  remint_credits:
+  - amount: "21117047366"
+    denom: uakt
+  total_burned:
+  - amount: "7188151065"
+    denom: uact
+  - amount: "0"
+    denom: uakt
+  total_minted:
+  - amount: "14232377932"
+    denom: uact
+  - amount: "0"
+    denom: uakt

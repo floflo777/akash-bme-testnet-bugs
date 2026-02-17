@@ -1,0 +1,15 @@
+deployment:
+  created_at: "124436"
+  id:
+    dseq: "124435"
+    owner: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+  state: closed
+escrow_account:
+  state:
+    settled_at: "124483"
+    state: closed
+    transferred:
+    - amount: "0.000000000000000000"
+      denom: uact
+groups:
+- state: closed

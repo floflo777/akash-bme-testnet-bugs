@@ -1,0 +1,14 @@
+Total open orders: 200 (hit pagination limit, actual count likely higher)
+Unique owners with open orders: 49
+
+Top 5 owners by open order count:
+  akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll: 22 orders
+  akash157pph7u24lf4dw7esd096epf5k59cdwufud5sk: 15 orders
+  akash15u3vnznw2avrzqfmpnheca35gv86t0xnmhmgkg: 11 orders
+  akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv: 10 orders
+  akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6: 9 orders
+
+Example: dseq 124435
+  Deployment state: closed (settled at block 124483)
+  Order state: open (created at block 124436)
+  The order remains open despite its parent deployment being closed.

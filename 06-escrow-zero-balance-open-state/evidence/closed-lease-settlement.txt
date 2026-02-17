@@ -1,0 +1,6 @@
+Total closed leases: 132
+Leases with any withdrawal: 0
+Total withdrawn across all closed leases: 0.0
+
+No provider has ever been paid for any lease on this chain.
+This affects both active (17) and closed (132) leases -- 149 total.

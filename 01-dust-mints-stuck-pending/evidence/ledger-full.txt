@@ -1,0 +1,2104 @@
+pagination:
+  next_key: null
+  total: "101"
+records:
+- id:
+    denom: uakt
+    height: "18383"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "0"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "47890"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "123569"
+    sequence: "1"
+    source: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    to: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "63928"
+    sequence: "1"
+    source: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "106992"
+    sequence: "1"
+    source: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    to: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "128424"
+    sequence: "1"
+    source: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "127440"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "80933"
+    sequence: "1"
+    source: akash10jq8azaaass3j42qchyyk5yuzh8g0xrsvftcgm
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash10jq8azaaass3j42qchyyk5yuzh8g0xrsvftcgm
+    to: akash10jq8azaaass3j42qchyyk5yuzh8g0xrsvftcgm
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "125857"
+    sequence: "1"
+    source: akash106su25q4grw0y84xamlewhwksf7mvlwk4dkwaq
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash106su25q4grw0y84xamlewhwksf7mvlwk4dkwaq
+    to: akash106su25q4grw0y84xamlewhwksf7mvlwk4dkwaq
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "125873"
+    sequence: "1"
+    source: akash106su25q4grw0y84xamlewhwksf7mvlwk4dkwaq
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash106su25q4grw0y84xamlewhwksf7mvlwk4dkwaq
+    to: akash106su25q4grw0y84xamlewhwksf7mvlwk4dkwaq
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "125948"
+    sequence: "1"
+    source: akash106su25q4grw0y84xamlewhwksf7mvlwk4dkwaq
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash106su25q4grw0y84xamlewhwksf7mvlwk4dkwaq
+    to: akash106su25q4grw0y84xamlewhwksf7mvlwk4dkwaq
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "127245"
+    sequence: "1"
+    source: akash13235z8meflnmw3zp72fhvus34lr0whawmsgp0y
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash13235z8meflnmw3zp72fhvus34lr0whawmsgp0y
+    to: akash13235z8meflnmw3zp72fhvus34lr0whawmsgp0y
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "127428"
+    sequence: "1"
+    source: akash13235z8meflnmw3zp72fhvus34lr0whawmsgp0y
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash13235z8meflnmw3zp72fhvus34lr0whawmsgp0y
+    to: akash13235z8meflnmw3zp72fhvus34lr0whawmsgp0y
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "125987"
+    sequence: "1"
+    source: akash1jy8qzvwazh8hzsrrq6eq6a5wtkvkvfpvmjxv2v
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1jy8qzvwazh8hzsrrq6eq6a5wtkvkvfpvmjxv2v
+    to: akash1jy8qzvwazh8hzsrrq6eq6a5wtkvkvfpvmjxv2v
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "127833"
+    sequence: "1"
+    source: akash1nawpnjvg58vss7cttvxa2tf6am42a972tdd35c
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1nawpnjvg58vss7cttvxa2tf6am42a972tdd35c
+    to: akash1nawpnjvg58vss7cttvxa2tf6am42a972tdd35c
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "127550"
+    sequence: "1"
+    source: akash15nwqj8uj0k05yme3aw2gdqjjpxj9gmyjv64wwz
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash15nwqj8uj0k05yme3aw2gdqjjpxj9gmyjv64wwz
+    to: akash15nwqj8uj0k05yme3aw2gdqjjpxj9gmyjv64wwz
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "122673"
+    sequence: "1"
+    source: akash15u3vnznw2avrzqfmpnheca35gv86t0xnmhmgkg
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash15u3vnznw2avrzqfmpnheca35gv86t0xnmhmgkg
+    to: akash15u3vnznw2avrzqfmpnheca35gv86t0xnmhmgkg
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "126691"
+    sequence: "1"
+    source: akash1h62p02c6nhx78trvvq32464tzvv0my905j6svm
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1h62p02c6nhx78trvvq32464tzvv0my905j6svm
+    to: akash1h62p02c6nhx78trvvq32464tzvv0my905j6svm
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "127222"
+    sequence: "1"
+    source: akash1h62p02c6nhx78trvvq32464tzvv0my905j6svm
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1h62p02c6nhx78trvvq32464tzvv0my905j6svm
+    to: akash1h62p02c6nhx78trvvq32464tzvv0my905j6svm
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "123417"
+    sequence: "1"
+    source: akash16n7d3eg5zcdccrlvhp5en508cytc864suhseuk
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash16n7d3eg5zcdccrlvhp5en508cytc864suhseuk
+    to: akash16n7d3eg5zcdccrlvhp5en508cytc864suhseuk
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "127944"
+    sequence: "1"
+    source: akash1m85stu5fvu6gxr6hv0jchat5xxujwhs9t93ket
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1m85stu5fvu6gxr6hv0jchat5xxujwhs9t93ket
+    to: akash1m85stu5fvu6gxr6hv0jchat5xxujwhs9t93ket
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "125534"
+    sequence: "2"
+    source: akash1mdnfu6csk7r6vxtwed86klqdc07zljc2tp4uf4
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1mdnfu6csk7r6vxtwed86klqdc07zljc2tp4uf4
+    to: akash1mdnfu6csk7r6vxtwed86klqdc07zljc2tp4uf4
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "126619"
+    sequence: "1"
+    source: akash1uhvjtu30v5avm40jr43u6t6vkzv3gjwpxu4swt
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1uhvjtu30v5avm40jr43u6t6vkzv3gjwpxu4swt
+    to: akash1uhvjtu30v5avm40jr43u6t6vkzv3gjwpxu4swt
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "124984"
+    sequence: "1"
+    source: akash17swj98mahz4m6602ckj8qsawrjreda9gm8glg9
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash17swj98mahz4m6602ckj8qsawrjreda9gm8glg9
+    to: akash17swj98mahz4m6602ckj8qsawrjreda9gm8glg9
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "128047"
+    sequence: "1"
+    source: akash17swj98mahz4m6602ckj8qsawrjreda9gm8glg9
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash17swj98mahz4m6602ckj8qsawrjreda9gm8glg9
+    to: akash17swj98mahz4m6602ckj8qsawrjreda9gm8glg9
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "124102"
+    sequence: "1"
+    source: akash17l8jv6gc73xhdk9hwfqyk6t3k8axw9fph35x9z
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash17l8jv6gc73xhdk9hwfqyk6t3k8axw9fph35x9z
+    to: akash17l8jv6gc73xhdk9hwfqyk6t3k8axw9fph35x9z
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "113863"
+    sequence: "1"
+    source: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+    to: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "125421"
+    sequence: "1"
+    source: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+    to: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "125782"
+    sequence: "1"
+    source: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+    to: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+  status: ledger_record_status_pending
+- id:
+    denom: uakt
+    height: "125834"
+    sequence: "1"
+    source: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+    to_denom: uact
+  pending_record:
+    coins_to_burn:
+      amount: "1"
+      denom: uakt
+    denom_to_mint: uact
+    owner: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+    to: akash1l0rzhfwjc6mlh5cmcj9xp3qvzec62uhp99n679
+  status: ledger_record_status_pending
+- executed_record:
+    burned:
+      coin:
+        amount: "1000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    burner: bme
+    minted: null
+    minted_to: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "2995182"
+        denom: uakt
+      price: "0.333869460000000000"
+  id:
+    denom: uact
+    height: "124717"
+    sequence: "2"
+    source: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "1000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    burner: bme
+    minted: null
+    minted_to: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "2993872"
+        denom: uakt
+      price: "0.334015570000000000"
+  id:
+    denom: uact
+    height: "124724"
+    sequence: "1"
+    source: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    burner: bme
+    minted: null
+    minted_to: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "149662927"
+        denom: uakt
+      price: "0.334084070000000000"
+  id:
+    denom: uact
+    height: "124871"
+    sequence: "1"
+    source: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    burner: bme
+    minted: null
+    minted_to: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "29865828"
+        denom: uakt
+      price: "0.334830820000000000"
+  id:
+    denom: uact
+    height: "124879"
+    sequence: "1"
+    source: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "1000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    burner: bme
+    minted: null
+    minted_to: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "2950406"
+        denom: uakt
+      price: "0.338936390000000000"
+  id:
+    denom: uact
+    height: "124942"
+    sequence: "1"
+    source: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "1000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    burner: bme
+    minted: null
+    minted_to: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "2942905"
+        denom: uakt
+      price: "0.339800290000000000"
+  id:
+    denom: uact
+    height: "125043"
+    sequence: "1"
+    source: akash1qyke2v5rhrjkpctpwav3qm0x42ey3mgw9qlhy6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "3300000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1q4pfeunr8q7vjt82sg3lwgla4l5f9ec85d8ge8
+    burner: bme
+    minted: null
+    minted_to: akash1q4pfeunr8q7vjt82sg3lwgla4l5f9ec85d8ge8
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "9729578"
+        denom: uakt
+      price: "0.339171930000000000"
+  id:
+    denom: uact
+    height: "122661"
+    sequence: "1"
+    source: akash1q4pfeunr8q7vjt82sg3lwgla4l5f9ec85d8ge8
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "500000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1q4pfeunr8q7vjt82sg3lwgla4l5f9ec85d8ge8
+    burner: bme
+    minted: null
+    minted_to: akash1q4pfeunr8q7vjt82sg3lwgla4l5f9ec85d8ge8
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "1476488"
+        denom: uakt
+      price: "0.338641310000000000"
+  id:
+    denom: uact
+    height: "123110"
+    sequence: "1"
+    source: akash1q4pfeunr8q7vjt82sg3lwgla4l5f9ec85d8ge8
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1y79cvph35j2q40vvzuh6fsd0ww6emw7px9zq5v
+    burner: bme
+    minted: null
+    minted_to: akash1y79cvph35j2q40vvzuh6fsd0ww6emw7px9zq5v
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "28813483"
+        denom: uakt
+      price: "0.347059740000000000"
+  id:
+    denom: uact
+    height: "80353"
+    sequence: "1"
+    source: akash1y79cvph35j2q40vvzuh6fsd0ww6emw7px9zq5v
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "20000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1y79cvph35j2q40vvzuh6fsd0ww6emw7px9zq5v
+    burner: bme
+    minted: null
+    minted_to: akash1y79cvph35j2q40vvzuh6fsd0ww6emw7px9zq5v
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "57740721"
+        denom: uakt
+      price: "0.346376000000000000"
+  id:
+    denom: uact
+    height: "80422"
+    sequence: "1"
+    source: akash1y79cvph35j2q40vvzuh6fsd0ww6emw7px9zq5v
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "5000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1y79cvph35j2q40vvzuh6fsd0ww6emw7px9zq5v
+    burner: bme
+    minted: null
+    minted_to: akash1y79cvph35j2q40vvzuh6fsd0ww6emw7px9zq5v
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "14404393"
+        denom: uakt
+      price: "0.347116320000000000"
+  id:
+    denom: uact
+    height: "80511"
+    sequence: "1"
+    source: akash1y79cvph35j2q40vvzuh6fsd0ww6emw7px9zq5v
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "33837274"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash19azg2xzktvfwmxvc5l33emx3ap6tfdwnsmxtht
+    burner: bme
+    minted: null
+    minted_to: akash19azg2xzktvfwmxvc5l33emx3ap6tfdwnsmxtht
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "100134529"
+        denom: uakt
+      price: "0.337918140000000000"
+  id:
+    denom: uact
+    height: "127005"
+    sequence: "1"
+    source: akash19azg2xzktvfwmxvc5l33emx3ap6tfdwnsmxtht
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "40000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "126434705"
+        denom: uakt
+      price: "0.316368830000000000"
+  id:
+    denom: uact
+    height: "17503"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "8000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "25286058"
+        denom: uakt
+      price: "0.316379870000000000"
+  id:
+    denom: uact
+    height: "17513"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "40000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "126664253"
+        denom: uakt
+      price: "0.315795490000000000"
+  id:
+    denom: uact
+    height: "18044"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "118000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "373960769"
+        denom: uakt
+      price: "0.315541120000000000"
+  id:
+    denom: uact
+    height: "18105"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "60000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "190668414"
+        denom: uakt
+      price: "0.314682430000000000"
+  id:
+    denom: uact
+    height: "18267"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "42977318"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "135452928"
+        denom: uakt
+      price: "0.317286000000000000"
+  id:
+    denom: uact
+    height: "20031"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "156862508"
+        denom: uakt
+      price: "0.318750480000000000"
+  id:
+    denom: uact
+    height: "43509"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "25000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "78417809"
+        denom: uakt
+      price: "0.318805130000000000"
+  id:
+    denom: uact
+    height: "43549"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "160853563"
+        denom: uakt
+      price: "0.310841730000000000"
+  id:
+    denom: uact
+    height: "47642"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "15000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "48461942"
+        denom: uakt
+      price: "0.309521230000000000"
+  id:
+    denom: uact
+    height: "47762"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "1"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "3"
+        denom: uakt
+      price: "0.311197160000000000"
+  id:
+    denom: uact
+    height: "47939"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "235048177"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    burner: bme
+    minted: null
+    minted_to: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "752364852"
+        denom: uakt
+      price: "0.312412490000000000"
+  id:
+    denom: uact
+    height: "48015"
+    sequence: "1"
+    source: akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "2000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    burner: bme
+    minted: null
+    minted_to: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "5893555"
+        denom: uakt
+      price: "0.339353700000000000"
+  id:
+    denom: uact
+    height: "123516"
+    sequence: "1"
+    source: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "100000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    burner: bme
+    minted: null
+    minted_to: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "295346"
+        denom: uakt
+      price: "0.338585660000000000"
+  id:
+    denom: uact
+    height: "123586"
+    sequence: "1"
+    source: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "1000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    burner: bme
+    minted: null
+    minted_to: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "2994061"
+        denom: uakt
+      price: "0.333994420000000000"
+  id:
+    denom: uact
+    height: "124587"
+    sequence: "1"
+    source: akash1x3uuksdhuqdujpa6g74hf89ec36l0ueasmkjeu
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "33845021"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1xmtl40g0x3x9qfxmklsa7cn53f7mafu4mhpuuk
+    burner: bme
+    minted: null
+    minted_to: akash1xmtl40g0x3x9qfxmklsa7cn53f7mafu4mhpuuk
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "100236480"
+        denom: uakt
+      price: "0.337651730000000000"
+  id:
+    denom: uact
+    height: "126944"
+    sequence: "1"
+    source: akash1xmtl40g0x3x9qfxmklsa7cn53f7mafu4mhpuuk
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "4000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash18vl2cj3msy0tp8kvvnf78qaekjzjsm6zqlw639
+    burner: bme
+    minted: null
+    minted_to: akash18vl2cj3msy0tp8kvvnf78qaekjzjsm6zqlw639
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "11806371"
+        denom: uakt
+      price: "0.338800120000000000"
+  id:
+    denom: uact
+    height: "90273"
+    sequence: "1"
+    source: akash18vl2cj3msy0tp8kvvnf78qaekjzjsm6zqlw639
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "30000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash18vl2cj3msy0tp8kvvnf78qaekjzjsm6zqlw639
+    burner: bme
+    minted: null
+    minted_to: akash18vl2cj3msy0tp8kvvnf78qaekjzjsm6zqlw639
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "88343015"
+        denom: uakt
+      price: "0.339585420000000000"
+  id:
+    denom: uact
+    height: "90368"
+    sequence: "1"
+    source: akash18vl2cj3msy0tp8kvvnf78qaekjzjsm6zqlw639
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "30000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash18vl2cj3msy0tp8kvvnf78qaekjzjsm6zqlw639
+    burner: bme
+    minted: null
+    minted_to: akash18vl2cj3msy0tp8kvvnf78qaekjzjsm6zqlw639
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "91760396"
+        denom: uakt
+      price: "0.326938430000000000"
+  id:
+    denom: uact
+    height: "105845"
+    sequence: "1"
+    source: akash18vl2cj3msy0tp8kvvnf78qaekjzjsm6zqlw639
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "33834828"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash18dxz2j0fx43e6lhdqr4e3n34hu6xp48n9rrftv
+    burner: bme
+    minted: null
+    minted_to: akash18dxz2j0fx43e6lhdqr4e3n34hu6xp48n9rrftv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "100005695"
+        denom: uakt
+      price: "0.338329010000000000"
+  id:
+    denom: uact
+    height: "126974"
+    sequence: "1"
+    source: akash18dxz2j0fx43e6lhdqr4e3n34hu6xp48n9rrftv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    burner: bme
+    minted: null
+    minted_to: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "157331546"
+        denom: uakt
+      price: "0.317800220000000000"
+  id:
+    denom: uact
+    height: "46768"
+    sequence: "1"
+    source: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    burner: bme
+    minted: null
+    minted_to: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "153945441"
+        denom: uakt
+      price: "0.324790390000000000"
+  id:
+    denom: uact
+    height: "63080"
+    sequence: "1"
+    source: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    burner: bme
+    minted: null
+    minted_to: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "153619619"
+        denom: uakt
+      price: "0.325479260000000000"
+  id:
+    denom: uact
+    height: "63142"
+    sequence: "1"
+    source: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "25000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    burner: bme
+    minted: null
+    minted_to: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "76718342"
+        denom: uakt
+      price: "0.325867310000000000"
+  id:
+    denom: uact
+    height: "63241"
+    sequence: "1"
+    source: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "30000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    burner: bme
+    minted: null
+    minted_to: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "91565339"
+        denom: uakt
+      price: "0.327634890000000000"
+  id:
+    denom: uact
+    height: "63384"
+    sequence: "1"
+    source: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "15000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    burner: bme
+    minted: null
+    minted_to: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "46218144"
+        denom: uakt
+      price: "0.324547860000000000"
+  id:
+    denom: uact
+    height: "63758"
+    sequence: "1"
+    source: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "1"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    burner: bme
+    minted: null
+    minted_to: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "3"
+        denom: uakt
+      price: "0.324950030000000000"
+  id:
+    denom: uact
+    height: "63963"
+    sequence: "1"
+    source: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "150000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    burner: bme
+    minted: null
+    minted_to: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "462035768"
+        denom: uakt
+      price: "0.324650190000000000"
+  id:
+    denom: uact
+    height: "64035"
+    sequence: "1"
+    source: akash1gz5tn3gan0ntjp58md6hsef09uamhfj56kjkhv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1229ml3vp6ykey4p783fp38ar8w6ugpq7rmk34u
+    burner: bme
+    minted: null
+    minted_to: akash1229ml3vp6ykey4p783fp38ar8w6ugpq7rmk34u
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "29860073"
+        denom: uakt
+      price: "0.334895360000000000"
+  id:
+    denom: uact
+    height: "128231"
+    sequence: "1"
+    source: akash1229ml3vp6ykey4p783fp38ar8w6ugpq7rmk34u
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "25000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash12wyeh4um832d73du33pjdsjnxe28nykqcfncew
+    burner: bme
+    minted: null
+    minted_to: akash12wyeh4um832d73du33pjdsjnxe28nykqcfncew
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "74477443"
+        denom: uakt
+      price: "0.335672100000000000"
+  id:
+    denom: uact
+    height: "129460"
+    sequence: "1"
+    source: akash12wyeh4um832d73du33pjdsjnxe28nykqcfncew
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "67154586"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1244h0u6chmqmnz8303fwv5cdjx55w5rl8hzvkv
+    burner: bme
+    minted: null
+    minted_to: akash1244h0u6chmqmnz8303fwv5cdjx55w5rl8hzvkv
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "199687889"
+        denom: uakt
+      price: "0.336297740000000000"
+  id:
+    denom: uact
+    height: "128262"
+    sequence: "1"
+    source: akash1244h0u6chmqmnz8303fwv5cdjx55w5rl8hzvkv
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    burner: bme
+    minted: null
+    minted_to: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "150281228"
+        denom: uakt
+      price: "0.332709550000000000"
+  id:
+    denom: uact
+    height: "73441"
+    sequence: "1"
+    source: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "1"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    burner: bme
+    minted: null
+    minted_to: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "3"
+        denom: uakt
+      price: "0.327734830000000000"
+  id:
+    denom: uact
+    height: "107020"
+    sequence: "1"
+    source: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "328978786"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    burner: bme
+    minted: null
+    minted_to: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "992641056"
+        denom: uakt
+      price: "0.331417670000000000"
+  id:
+    denom: uact
+    height: "107180"
+    sequence: "1"
+    source: akash12md4zrgkpf5k9dkzy7f9xvru9gcrnrgwmjnfmf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1trlzq9j55v8adkngypuppmjhekq8z2zf8q9a35
+    burner: bme
+    minted: null
+    minted_to: akash1trlzq9j55v8adkngypuppmjhekq8z2zf8q9a35
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "150356707"
+        denom: uakt
+      price: "0.332542530000000000"
+  id:
+    denom: uact
+    height: "126050"
+    sequence: "2"
+    source: akash1trlzq9j55v8adkngypuppmjhekq8z2zf8q9a35
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    burner: bme
+    minted: null
+    minted_to: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "29903615"
+        denom: uakt
+      price: "0.334407720000000000"
+  id:
+    denom: uact
+    height: "120739"
+    sequence: "1"
+    source: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    burner: bme
+    minted: null
+    minted_to: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "29833025"
+        denom: uakt
+      price: "0.335198990000000000"
+  id:
+    denom: uact
+    height: "120783"
+    sequence: "1"
+    source: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    burner: bme
+    minted: null
+    minted_to: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "149292805"
+        denom: uakt
+      price: "0.334912320000000000"
+  id:
+    denom: uact
+    height: "120809"
+    sequence: "1"
+    source: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    burner: bme
+    minted: null
+    minted_to: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "29850124"
+        denom: uakt
+      price: "0.335006980000000000"
+  id:
+    denom: uact
+    height: "120938"
+    sequence: "1"
+    source: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    burner: bme
+    minted: null
+    minted_to: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "29818599"
+        denom: uakt
+      price: "0.335361160000000000"
+  id:
+    denom: uact
+    height: "128150"
+    sequence: "1"
+    source: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    burner: bme
+    minted: null
+    minted_to: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "29847411"
+        denom: uakt
+      price: "0.335037430000000000"
+  id:
+    denom: uact
+    height: "128181"
+    sequence: "1"
+    source: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "2500000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    burner: bme
+    minted: null
+    minted_to: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "7464914"
+        denom: uakt
+      price: "0.334900000000000000"
+  id:
+    denom: uact
+    height: "128222"
+    sequence: "1"
+    source: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "5000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    burner: bme
+    minted: null
+    minted_to: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "14867796"
+        denom: uakt
+      price: "0.336297310000000000"
+  id:
+    denom: uact
+    height: "128288"
+    sequence: "1"
+    source: akash1t2ek3whhllrlkq44phrc729kpw7dg9wkr2jgqf
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "69477110"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1duy4vq46zq3c55ne23mq5zxe83jlf0jpvgde3l
+    burner: bme
+    minted: null
+    minted_to: akash1duy4vq46zq3c55ne23mq5zxe83jlf0jpvgde3l
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "200642811"
+        denom: uakt
+      price: "0.346272610000000000"
+  id:
+    denom: uact
+    height: "81347"
+    sequence: "1"
+    source: akash1duy4vq46zq3c55ne23mq5zxe83jlf0jpvgde3l
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1w9c7ltugv2ezlr9q0ndhm06f2y0c0p65jsxzfp
+    burner: bme
+    minted: null
+    minted_to: akash1w9c7ltugv2ezlr9q0ndhm06f2y0c0p65jsxzfp
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "145941133"
+        denom: uakt
+      price: "0.342603890000000000"
+  id:
+    denom: uact
+    height: "79185"
+    sequence: "1"
+    source: akash1w9c7ltugv2ezlr9q0ndhm06f2y0c0p65jsxzfp
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "20000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1w9c7ltugv2ezlr9q0ndhm06f2y0c0p65jsxzfp
+    burner: bme
+    minted: null
+    minted_to: akash1w9c7ltugv2ezlr9q0ndhm06f2y0c0p65jsxzfp
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "57856296"
+        denom: uakt
+      price: "0.345684070000000000"
+  id:
+    denom: uact
+    height: "79357"
+    sequence: "1"
+    source: akash1w9c7ltugv2ezlr9q0ndhm06f2y0c0p65jsxzfp
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "5000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1w9c7ltugv2ezlr9q0ndhm06f2y0c0p65jsxzfp
+    burner: bme
+    minted: null
+    minted_to: akash1w9c7ltugv2ezlr9q0ndhm06f2y0c0p65jsxzfp
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "14513517"
+        denom: uakt
+      price: "0.344506430000000000"
+  id:
+    denom: uact
+    height: "79580"
+    sequence: "1"
+    source: akash1w9c7ltugv2ezlr9q0ndhm06f2y0c0p65jsxzfp
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1w0202j8u5drwj88scf3884dau0zqmz3munmc45
+    burner: bme
+    minted: null
+    minted_to: akash1w0202j8u5drwj88scf3884dau0zqmz3munmc45
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "143890949"
+        denom: uakt
+      price: "0.347485370000000000"
+  id:
+    denom: uact
+    height: "80701"
+    sequence: "1"
+    source: akash1w0202j8u5drwj88scf3884dau0zqmz3munmc45
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "100000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "296831"
+        denom: uakt
+      price: "0.336891000000000000"
+  id:
+    denom: uact
+    height: "123383"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "100000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "298389"
+        denom: uakt
+      price: "0.335132040000000000"
+  id:
+    denom: uact
+    height: "125787"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "149247"
+        denom: uakt
+      price: "0.335013420000000000"
+  id:
+    denom: uact
+    height: "125791"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "20000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "59097842"
+        denom: uakt
+      price: "0.338421830000000000"
+  id:
+    denom: uact
+    height: "126761"
+    sequence: "2"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "15000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "44319665"
+        denom: uakt
+      price: "0.338450210000000000"
+  id:
+    denom: uact
+    height: "126785"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "29524626"
+        denom: uakt
+      price: "0.338700300000000000"
+  id:
+    denom: uact
+    height: "126800"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "10000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "29537584"
+        denom: uakt
+      price: "0.338551720000000000"
+  id:
+    denom: uact
+    height: "126802"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "15000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "44374606"
+        denom: uakt
+      price: "0.338031170000000000"
+  id:
+    denom: uact
+    height: "126819"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "148752444"
+        denom: uakt
+      price: "0.336128930000000000"
+  id:
+    denom: uact
+    height: "127164"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed
+- executed_record:
+    burned:
+      coin:
+        amount: "50000000"
+        denom: uact
+      price: "1.000000000000000000"
+    burned_from: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    burner: bme
+    minted: null
+    minted_to: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    minter: bme
+    remint_credit_accrued: null
+    remint_credit_issued:
+      coin:
+        amount: "148786550"
+        denom: uakt
+      price: "0.336051880000000000"
+  id:
+    denom: uact
+    height: "127169"
+    sequence: "1"
+    source: akash1wucdrk6up3lx92j8rv4dzw39j3fm40mzpq0dll
+    to_denom: uakt
+  status: ledger_record_status_executed

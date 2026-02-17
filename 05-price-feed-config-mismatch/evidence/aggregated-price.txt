@@ -1,0 +1,17 @@
+aggregated_price:
+  denom: akt
+  deviation_bps: "0"
+  max_price: "0.335600340000000000"
+  median_price: "0.335600340000000000"
+  min_price: "0.335600340000000000"
+  num_sources: 1
+  timestamp: "2026-02-17T23:16:10.809211385Z"
+  twap: "0.335332155000000000"
+price_health:
+  denom: akt
+  deviation_ok: true
+  failure_reason: []
+  has_min_sources: true
+  is_healthy: true
+  total_healthy_sources: 1
+  total_sources: 1

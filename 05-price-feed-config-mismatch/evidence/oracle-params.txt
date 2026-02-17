@@ -1,0 +1,10 @@
+params:
+  feed_contracts_params:
+  - '@type': /akash.oracle.v1.PythContractParams
+    akt_price_feed_id: 0x4ea5bb4d2f5900cc2e97ba534240950740b4d3b89fe712a94a7304fd2fd92702
+  max_price_deviation_bps: "150"
+  max_price_staleness_blocks: "60"
+  min_price_sources: 1
+  sources:
+  - akash1aptswu2s7tyq0emhdgad8l333gmux4lpuggdnp
+  twap_window: "50"

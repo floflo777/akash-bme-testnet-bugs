@@ -1,0 +1,6 @@
+balances:
+- amount: "345771"
+  denom: uact
+- amount: "21195034037"
+  denom: uakt
+pagination: {}

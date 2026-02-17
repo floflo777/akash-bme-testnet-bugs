@@ -1,0 +1,22 @@
+Close reason distribution across 132 closed leases:
+  lease_closed_owner: 118
+  lease_closed_reason_manifest_timeout: 5
+  lease_closed_reason_unspecified: 9
+
+All 9 leases with reason_unspecified:
+
+dseq=17257 owner=akash1xdtnt3pfk5md7ket6uy3wntpsp0v5zlla0efs6 provider=akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn created=17277 closed=124917
+dseq=1771299081878 owner=akash1wf50shs5wmmkk2tgnhst0q363syf7tvmchvz29 provider=akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn created=116840 closed=125980
+dseq=103440 owner=akash1htvat6rjs47f92puc47kg8pyafknldvdpqvc0l provider=akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn created=103446 closed=124923
+dseq=116099 owner=akash1azlukteccrp4xhyaf8gzavweerczh7x06lw3pj provider=akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn created=116150 closed=124924
+dseq=120673 owner=akash17l8jv6gc73xhdk9hwfqyk6t3k8axw9fph35x9z provider=akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn created=120705 closed=124925
+dseq=120866 owner=akash17l8jv6gc73xhdk9hwfqyk6t3k8axw9fph35x9z provider=akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn created=120891 closed=124926
+dseq=121176 owner=akash17l8jv6gc73xhdk9hwfqyk6t3k8axw9fph35x9z provider=akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn created=121192 closed=124927
+dseq=121220 owner=akash17l8jv6gc73xhdk9hwfqyk6t3k8axw9fph35x9z provider=akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn created=121234 closed=125978
+dseq=121254 owner=akash17l8jv6gc73xhdk9hwfqyk6t3k8axw9fph35x9z provider=akash1wr4663g2kydjw4vmwtqsy8f4fevnvntuuhyusn created=121297 closed=125979
+
+Notes:
+- All 9 use the same provider (akash1wr466...)
+- All closed in a narrow block range (124917-125980)
+- One has anomalous dseq 1771299081878 (far outside normal range)
+- 5 of 9 belong to the same owner (akash17l8jv6...)
